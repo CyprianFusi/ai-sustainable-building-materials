@@ -1,0 +1,33 @@
+ seed split          model  rmse   mae   bias  coverage  mean_width
+   42  test        physics 1.929 1.563 -1.270     0.883       6.235
+   42  test  random_forest 1.970 1.559  0.067     0.893       6.355
+   42  test       boosting 1.509 1.189 -0.017     0.905       4.964
+   42  test neural_network 1.309 1.054 -0.042     0.897       4.248
+   42  test         hybrid 1.220 0.969 -0.000     0.882       3.910
+   42 shift        physics 2.531 2.077 -1.766     0.763       6.235
+   42 shift  random_forest 4.975 4.234  4.096     0.402       6.355
+   42 shift       boosting 3.670 3.068  2.845     0.453       4.964
+   42 shift neural_network 2.815 2.259  1.778     0.562       4.248
+   42 shift         hybrid 1.643 1.332  0.311     0.742       3.910
+   73  test        physics 1.890 1.533 -1.250     0.923       6.798
+   73  test  random_forest 1.881 1.483 -0.079     0.897       6.131
+   73  test       boosting 1.449 1.143 -0.056     0.897       4.751
+   73  test neural_network 1.173 0.935 -0.020     0.925       4.233
+   73  test         hybrid 1.149 0.925 -0.023     0.910       3.895
+   73 shift        physics 2.571 2.095 -1.758     0.810       6.798
+   73 shift  random_forest 4.341 3.586  3.354     0.473       6.131
+   73 shift       boosting 3.533 2.912  2.620     0.450       4.751
+   73 shift neural_network 2.118 1.657  0.526     0.697       4.233
+   73 shift         hybrid 1.744 1.382  0.318     0.763       3.895
+ seed  context  candidates  oracle_feasible_rate  base_co2_kg  chosen_co2_kg  base_energy_kwh  chosen_energy_kwh  chosen_oracle_strength
+   42  nominal          17                 1.000      128.757         74.034           167.63             97.000                  37.643
+   42 moderate          12                 1.000      129.065         78.243           169.03            115.980                  37.371
+   42    shift           9                 0.889      129.417         83.940           170.63            138.346                  35.966
+   73  nominal           7                 1.000      128.757         74.106           167.63             97.361                  37.620
+   73 moderate          19                 1.000      129.065         77.767           169.03            113.987                  37.446
+   73    shift          14                 0.714      129.417         86.808           170.63            140.162                  36.601
+        seed  scenario_seed  tracking_rmse  quality_violation_rate  mean_energy  mean_co2  mean_cost  mean_clinker
+policy                                                                                                            
+fixed   57.5          158.5          1.356                     0.0      168.201   128.883     37.304       146.000
+mpc     57.5          158.5          0.372                     0.0      147.014   101.268     34.958       104.296
+pi      57.5          158.5          0.890                     0.0      162.206   124.127     36.727       139.755

@@ -1,0 +1,13 @@
+{
+  "base": 37.56023540740596,
+  "prediction": 43.078617362983785,
+  "contributions": {
+    "binder_fraction": -2.7742775645150175,
+    "clinker_fraction": -0.31178418549313286,
+    "water_binder": 2.5615905985434813,
+    "curing_index": 3.5846924761779815,
+    "mixing_index": -1.1988021764607755,
+    "scm_reactivity": 1.5560533694144394,
+    "aggregate_moisture": 2.100909437910845
+  }
+}
